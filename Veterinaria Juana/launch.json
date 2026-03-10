@@ -1,0 +1,15 @@
+{
+    // Configuración para depurar el Front-end de la Veterinaria en Chrome
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "chrome",
+            "request": "launch",
+            "name": "Veterinaria: Debug Chrome",
+            "url": "http://localhost:5000", 
+            "webRoot": "${workspaceFolder}",
+            "sourceMaps": true,
+            "skipFiles": ["<node_internals>/**"]
+        }
+    ]
+}
